@@ -6,8 +6,20 @@ Here is how to create your first module and run it.
 
 * Put a skeleton there:
 
-`window.SJ.module('default', function(sj) {`
+`window.SJ.module('mymodule', function(sj) {`
 
 `   alert('Hello World!');`
 
 `});`
+
+* Edit settings.json
+
+`{`
+
+`    "modules" : {`
+
+`        "test" : "APP_NAME/modules/mymodule"`
+
+`    }`
+
+`}`
