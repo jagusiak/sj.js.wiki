@@ -53,4 +53,4 @@ Here is whole settings.json (for better view):
         "module" : "test",
         "action" : "start"
     }
-}`
+`}
