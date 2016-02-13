@@ -19,3 +19,14 @@ Here is how to create your first module and run it.
          }
 
     `}`
+
+* It is your first module - but it doesn't do anything, let's run it on start. Add following section to your json:
+
+    
+
+    `    "modules" : {
+
+            "mymodule" : "APP_NAME/modules/mymodule"
+
+         }
+    `
