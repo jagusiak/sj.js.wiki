@@ -1,6 +1,6 @@
 Welcome to the sj.js wiki!
 
-# sj.js
+# sj.js - Simple Joy
 is simple (joy) javascript framework used to create animations in games, using html4.
 
 ## Wiki Content
