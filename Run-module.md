@@ -6,8 +6,7 @@ Here is how to create your first module and run it.
 
 * Put a skeleton there:
 
-    ` 
-    window.SJ.module('mymodule', function(sj) { return {
+    `window.SJ.module('mymodule', function(sj) { return {
 
         start : function() {
 
