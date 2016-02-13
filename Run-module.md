@@ -14,8 +14,8 @@ Here is how to create your first module and run it.
 
         "modules" : {
 
-            `"test" : "APP_NAME/modules/mymodule"`
+            "mymodule" : "APP_NAME/modules/mymodule"
 
-         `}`
+         }
 
     `}`
