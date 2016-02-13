@@ -5,6 +5,7 @@ is simple (joy) javascript framework used to create animations in games, using h
 
 ## Wiki Content
 ### Getting started
+How to start new project. What you need to kick off with sj.js
 ### Setting up canvas
 ### Secene management
 ### Adding object
