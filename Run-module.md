@@ -36,3 +36,21 @@ Here is how to create your first module and run it.
     
 
 And your first module should start on the start.
+
+Here is whole settings.json (for better view):
+
+`{
+    "configuration": {
+        "scenes" : {
+            "scope" : "APP",
+            "file" : "scenes"
+        }
+    },
+    "modules" : {
+        "test" : "APP_NAME/modules/test"
+    },
+    "init" : {
+        "module" : "test",
+        "action" : "start"
+    }
+}`
