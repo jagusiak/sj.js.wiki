@@ -39,7 +39,7 @@ And your first module should start on the start.
 
 Here is whole settings.json (for better view):
 
-`{`
+`{
     "configuration": {
         "scenes" : {
             "scope" : "APP",
@@ -53,4 +53,4 @@ Here is whole settings.json (for better view):
         "module" : "test",
         "action" : "start"
     }
-`}`
+}`
