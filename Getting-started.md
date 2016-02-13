@@ -1,8 +1,8 @@
 ### Getting Started
 
-Here is how to run basic app:
+Here is how to run an app:
 
-* Clone app to your location:
+* Clone a repository to your location:
 
 `git clone https://github.com/jagusiak/sj.js`
 
@@ -10,9 +10,9 @@ Here is how to run basic app:
 
 `python sj.py new`
 
-It will create new directory called app. If you want to create app with different name, or another, you can use additional parameter specifing name: `python sj.py new differentName`
+It will create new directory called 'app'. If you want to create an app with a different name, or another, you can use an additional parameter specifing name: `python sj.py new differentName`
 
-* Create html file to run app, here is skeleton:
+* Create a html file to run an app, here is a skeleton:
 
 `
 <!DOCTYPE html>
