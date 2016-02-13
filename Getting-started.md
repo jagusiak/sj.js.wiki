@@ -24,7 +24,7 @@ It will create new directory called app. If you want to create app with differen
     </head>
     <body>
         <div id="sj-canvas" style="width:400px;height: 400px; border: 1px solid black; margin: 10px auto 0 auto;position: relative;overflow: hidden;cursor:none"></div>
-        <script src="sj-app-m.js" ></script>
+        <script src="sj.js" ></script>
         <script>SJ.init();</script>
     </body>
 </html>
