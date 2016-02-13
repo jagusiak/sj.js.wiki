@@ -47,10 +47,10 @@ Here is whole settings.json (for better view):
         }
     },
     "modules" : {
-        "test" : "APP_NAME/modules/test"
+        "mymodule" : "APP_NAME/modules/mymodule"
     },
     "init" : {
-        "module" : "test",
+        "module" : "mymodule",
         "action" : "start"
     }
 }`
