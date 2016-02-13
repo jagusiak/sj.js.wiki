@@ -8,7 +8,7 @@ Here is how to create your first module and run it.
 
 `window.SJ.module('mymodule', function(sj) {`
 
-`   alert('Hello World!');`
+    `alert('Hello World!');`
 
 `});`
 
@@ -16,10 +16,10 @@ Here is how to create your first module and run it.
 
 `{`
 
-`    "modules" : {`
+    `"modules" : {`
 
-`        "test" : "APP_NAME/modules/mymodule"`
+        `"test" : "APP_NAME/modules/mymodule"`
 
-`    }`
+     `}`
 
 `}`
