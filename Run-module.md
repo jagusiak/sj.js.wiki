@@ -33,7 +33,6 @@ Here is how to create your first module and run it.
     `    "init" : {`
 
             "module" : "mymodule",
-
             "action" : "start"
 
     `     }`
