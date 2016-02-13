@@ -12,7 +12,7 @@ Here is how to create your first module and run it.
 
     `{`
 
-        `"modules" : {`
+        "modules" : {
 
             `"test" : "APP_NAME/modules/mymodule"`
 
