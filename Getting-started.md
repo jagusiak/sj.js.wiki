@@ -14,6 +14,7 @@ It will create new directory called app. If you want to create app with differen
 
 * Create html file to run app, here is skeleton:
 
+`
 <!DOCTYPE html>
 <html>
     <head>
@@ -27,7 +28,7 @@ It will create new directory called app. If you want to create app with differen
         <script>SJ.init();</script>
     </body>
 </html>
-
+`
 
 If you create app with other name, you should use line: `<script>SJ.init('yourAppName');</script>`
 
