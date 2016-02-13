@@ -16,7 +16,7 @@ Here is how to create your first module and run it.
         }
 
     }; });
-    ` `
+    `
 
 * Edit settings.json
 
