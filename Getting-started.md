@@ -13,6 +13,7 @@ Here is how to run basic app:
 It will create new directory called app. If you want to create app with different name, or another, you can use additional parameter specifing name: `python sj.py new differentName`
 
 * Create html file to run app, here is skeleton:
+
 `<!DOCTYPE html>`
 
 `<html>`
@@ -38,3 +39,9 @@ It will create new directory called app. If you want to create app with differen
 `    </body>`
 
 `</html>`
+
+If you create app with other name, you should use line: `<script>SJ.init('yourAppName');</script>`
+
+* Run html file on your browser
+
+You may face problem when you are not running file from server - but stright from disk. You need to run browser with enabled option to allow file access files (for instance, chrome run with option --allow-file-access-from-files allows to do that)
