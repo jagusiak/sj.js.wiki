@@ -34,4 +34,8 @@ If you create app with other name, you should use line: `<script>SJ.init('yourAp
 
 * Run html file on your browser
 
-You may face problem when you are not running file from server - but stright from disk. You need to run browser with enabled option to allow file access files (for instance, chrome run with option --allow-file-access-from-files allows to do that)
+You may face problem when you are not running file from server - but stright from disk. You need to run browser with enabled option to allow file access files (for instance, chrome run with option --allow-file-access-from-files allows to do that).
+If you are unable to do that - please see minification section. Minification allows to overcome this problem.
+
+
+This is a first app. It is not impressive - but we will work on that!
