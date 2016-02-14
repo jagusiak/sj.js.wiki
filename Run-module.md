@@ -2,7 +2,7 @@
 
 Here is how to create your first module and run it.
 
-* Add new file to modules directory: `mymodule.js`
+* Add a new file to modules directory: `mymodule.js`
 
 * Put a skeleton there:
 
