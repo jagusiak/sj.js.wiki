@@ -10,7 +10,7 @@ Here is how to run an app:
 
 `python sj.py new`
 
-It will create new directory called 'app'. If you want to create an app with a different name, or another, you can use an additional parameter specifing name: `python sj.py new differentName`
+It will create a new directory called 'app'. If you want to create an app with a different name, or another, you can use an additional parameter specifing the name: `python sj.py new differentName`
 
 * Create a html file to run an app, here is a skeleton:
 
@@ -30,11 +30,11 @@ It will create new directory called 'app'. If you want to create an app with a d
 </html>
 `
 
-If you create app with other name, you should use line: `<script>SJ.init('yourAppName');</script>`
+If you created an app with other name, you should use a following line: `<script>SJ.init('yourAppName');</script>`
 
-* Run html file on your browser
+* Run the html file on your browser
 
-You may face problem when you are not running file from server - but stright from disk. You need to run browser with enabled option to allow file access files (for instance, chrome run with option --allow-file-access-from-files allows to do that).
+You may face a problem when you are not running a file from server - but stright from a disk. You need to run a browser with enabled option to allow a file access files (for instance, chrome run with option --allow-file-access-from-files allows to do that).
 If you are unable to do that - please see minification section. Minification allows to overcome this problem.
 
 
