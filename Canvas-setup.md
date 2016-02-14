@@ -32,3 +32,12 @@ From start - it is empty - all default values are used. You may changed by setti
 * fps (by default: 20) - how many frames should be rendered in second
 * width (by default: 1) - determines what in-canvas x position of element on the right edge, for instacne, object placed on x position = 0.5, will be placed 200px from left edge (if canvas style: width was set to 400px) 
 * height (by default: 1) - determines what in-canvas y position of element on the bottom edge, for instacne, object placed on u position = 0.75, will be placed 300px from top edge (if canvas style: height was set to 400px)
+
+Whole conifg/canvas.json may look like:
+`{
+    "canvas_id" : "sj-canvas",
+    "redner" : "h4renderer",
+    "fps" : 20,
+    "width" : 1.0,
+    "height" : 1.0
+}`
