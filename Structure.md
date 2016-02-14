@@ -1,6 +1,6 @@
 ### Structure
 
-Your new app have certain structure, which is as follows:
+Your new app have a certain structure, which is as follows:
 `/yourAppName/`
 
 `---/config/`
@@ -26,4 +26,4 @@ This is location for your code. It should be devided into modules - it is easier
 
 **settings.json**
 
-This is main configuration of appm there are stored alll information which are needed to manage app, like list of config files, start app and etc ...
+This is the main configuration of app - there are stored all information which are needed to manage an app, like list of config files, start module and etc ...
