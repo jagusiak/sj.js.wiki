@@ -41,3 +41,6 @@ Whole conifg/canvas.json may look like:
     "width" : 1.0,
     "height" : 1.0
 }`
+
+**Script initalization/star**
+
