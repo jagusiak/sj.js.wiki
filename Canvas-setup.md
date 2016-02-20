@@ -42,5 +42,8 @@ Whole conifg/canvas.json may look like:
     "height" : 1.0
 }`
 
-**Script initalization/star**
+**Script initalization**
 
+To run script in html only two elemnts are needed:
+* Include main javascript file (base file is sj.js, but you may use merged file or your own minified), ie: `<script src="sj-app-m.js" ></script>`
+* Put script initalization `<script>SJ.init('appName');</script>` where appName is your app (directory name). If you left function argument empty - it will try init default appName = 'app' 
